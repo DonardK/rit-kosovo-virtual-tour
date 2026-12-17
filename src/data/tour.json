@@ -1,0 +1,882 @@
+{
+  "start": "gate",
+  "nodes": [
+    {
+      "id": "gate",
+      "name": "Campus Gate",
+      "zone": "Outdoor",
+      "intro": "Arriving at RIT Kosovo. The campus sign stands at the gate, with the main building just up the paved road.",
+      "pano": {
+        "file": "Entry(1).glb",
+        "forward": -95
+      },
+      "links": [
+        {
+          "to": "parking",
+          "yaw": -5,
+          "pitch": -16,
+          "label": "Front Yard"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 65,
+          "pitch": 2,
+          "title": "RIT Kosovo",
+          "text": "The campus sign at the main gate, right by the street."
+        }
+      ]
+    },
+    {
+      "id": "parking",
+      "name": "Front Yard & Parking",
+      "zone": "Outdoor",
+      "intro": "The front yard opens up on the left, the parking area on the right, with the main building ahead.",
+      "pano": {
+        "file": "RightSideParking_LeftSideFrontYard(2).glb",
+        "forward": -120
+      },
+      "links": [
+        {
+          "to": "entrance",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Main Entrance"
+        },
+        {
+          "to": "gate",
+          "yaw": 160,
+          "pitch": -16,
+          "label": "Gate"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 30,
+          "pitch": 14,
+          "title": "Main Building",
+          "text": "The academic building, wearing its programme banners."
+        },
+        {
+          "yaw": -120,
+          "pitch": 0,
+          "title": "Front Yard",
+          "text": "Trees, lawn and planted beds in front of the campus."
+        }
+      ]
+    },
+    {
+      "id": "entrance",
+      "name": "Main Entrance",
+      "zone": "Outdoor",
+      "intro": "The main entrance is on your right, up the steps; the benches under the pergola are to your left.",
+      "startYaw": 0,
+      "pano": {
+        "file": "LeftSideBenches_RightSideEntry(3).glb",
+        "forward": -70
+      },
+      "links": [
+        {
+          "to": "benches",
+          "yaw": -60,
+          "pitch": -16,
+          "label": "Garden Benches"
+        },
+        {
+          "to": "lobby",
+          "yaw": 75,
+          "pitch": -10,
+          "label": "Enter Building"
+        },
+        {
+          "to": "parking",
+          "yaw": -170,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 95,
+          "pitch": 18,
+          "title": "Programme Banners",
+          "text": "Banners on the facade announce RIT Kosovo's degree programmes."
+        }
+      ]
+    },
+    {
+      "id": "benches",
+      "name": "Garden Benches",
+      "zone": "Outdoor",
+      "intro": "Benches under the covered pergola, a favourite spot between classes, facing the main entrance.",
+      "pano": {
+        "file": "Benches(4).glb",
+        "forward": 50
+      },
+      "links": [
+        {
+          "to": "lobby",
+          "yaw": 0,
+          "pitch": -8,
+          "label": "Enter Building"
+        },
+        {
+          "to": "entrance",
+          "yaw": 60,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -140,
+          "pitch": 28,
+          "title": "Pergola",
+          "text": "A covered seating area with benches along the garden."
+        }
+      ]
+    },
+    {
+      "id": "lobby",
+      "name": "Entrance Lobby",
+      "zone": "First Floor",
+      "intro": "Just inside the main doors: reception is on your left, the staircase and vending machines on your right.",
+      "startYaw": 0,
+      "pano": {
+        "file": "LeftSideReception_RightSideStairsVendingMachine(5).glb",
+        "forward": -150
+      },
+      "links": [
+        {
+          "to": "lobbyInner",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Lobby"
+        },
+        {
+          "to": "stairs",
+          "yaw": 90,
+          "pitch": -10,
+          "label": "Stairs"
+        },
+        {
+          "to": "benches",
+          "yaw": 165,
+          "pitch": -12,
+          "label": "Exit"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -90,
+          "pitch": 6,
+          "title": "Reception",
+          "text": "The RIT Kosovo welcome desk, the first stop for visitors."
+        },
+        {
+          "yaw": 40,
+          "pitch": 8,
+          "title": "Donor Recognition Wall",
+          "text": "Honouring the people and organisations who support the college."
+        }
+      ]
+    },
+    {
+      "id": "stairs",
+      "name": "Stairs & Vending",
+      "zone": "First Floor",
+      "intro": "The main staircase up to the other floors, with vending machines right beside it.",
+      "startYaw": 70,
+      "pano": {
+        "file": "Stairs_VendingMachine(6).glb",
+        "forward": 170
+      },
+      "links": [
+        {
+          "to": "lobby",
+          "yaw": -160,
+          "pitch": -16,
+          "label": "Lobby"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 70,
+          "pitch": 12,
+          "title": "Staircase",
+          "text": "Leads up to the upper floors of the building."
+        },
+        {
+          "yaw": 110,
+          "pitch": 0,
+          "title": "Vending Machines",
+          "text": "Snacks and drinks, right by the stairs."
+        }
+      ]
+    },
+    {
+      "id": "lobbyInner",
+      "name": "Lobby & Elevator",
+      "zone": "First Floor",
+      "intro": "The heart of the lobby, by the elevator and the floor directory. A short hall on the left leads to the kitchen.",
+      "startYaw": 0,
+      "pano": {
+        "file": "APartOfEntry_LeftSideKitchen(7).glb",
+        "forward": 95
+      },
+      "links": [
+        {
+          "to": "admissionsHall",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Main Corridor"
+        },
+        {
+          "to": "kitchen",
+          "yaw": -90,
+          "pitch": -16,
+          "label": "Kitchen"
+        },
+        {
+          "to": "lobby",
+          "yaw": 150,
+          "pitch": -16,
+          "label": "Entrance"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -150,
+          "pitch": 2,
+          "title": "Elevator",
+          "text": "Lift access to every floor."
+        },
+        {
+          "yaw": -35,
+          "pitch": 6,
+          "title": "Floor Directory",
+          "text": "Shows what is on each floor of the building."
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "zone": "First Floor",
+      "intro": "The glass-walled kitchen down the side hall, where students and staff grab a coffee or lunch.",
+      "startYaw": -90,
+      "pano": {
+        "file": "APartOfKitchen(8).glb",
+        "forward": -5
+      },
+      "links": [
+        {
+          "to": "lobbyInner",
+          "yaw": 90,
+          "pitch": -16,
+          "label": "Lobby"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -130,
+          "pitch": 2,
+          "title": "Kitchen",
+          "text": "A shared kitchen behind the glass wall."
+        },
+        {
+          "yaw": 35,
+          "pitch": 4,
+          "title": "Map Wall",
+          "text": "A world map pinned with photos from students' travels and exchanges."
+        }
+      ]
+    },
+    {
+      "id": "admissionsHall",
+      "name": "Admissions Office",
+      "zone": "First Floor",
+      "intro": "The main corridor begins here. The Admissions Office is on your right, the staff restrooms on your left.",
+      "startYaw": 0,
+      "pano": {
+        "file": "RightSideAdmissionsOffice_LeftSideStaffBathroom(9).glb",
+        "forward": 27
+      },
+      "links": [
+        {
+          "to": "lockers",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "admissions",
+          "yaw": 43,
+          "pitch": -8,
+          "label": "Admissions"
+        },
+        {
+          "to": "lobbyInner",
+          "yaw": -130,
+          "pitch": -16,
+          "label": "Lobby"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -40,
+          "pitch": 4,
+          "title": "Staff Restrooms",
+          "text": "Restrooms for faculty and staff."
+        }
+      ]
+    },
+    {
+      "id": "admissions",
+      "name": "Inside Admissions",
+      "zone": "First Floor",
+      "intro": "Inside the Admissions Office, where prospective students get help with applications and enrolment.",
+      "startYaw": 90,
+      "pano": {
+        "file": "AdmissionsOffice(10).glb",
+        "forward": -100
+      },
+      "links": [
+        {
+          "to": "admissionsHall",
+          "yaw": -125,
+          "pitch": -16,
+          "label": "Corridor"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 70,
+          "pitch": 6,
+          "title": "Admissions Team",
+          "text": "Talk to the team about programmes, applications and scholarships."
+        }
+      ]
+    },
+    {
+      "id": "lockers",
+      "name": "Locker Corridor",
+      "zone": "First Floor",
+      "intro": "Student lockers line the right side of the corridor, past the Dean's List board.",
+      "pano": {
+        "file": "GoingForward_RightLockers(11).glb",
+        "forward": -95
+      },
+      "links": [
+        {
+          "to": "lockersEnd",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "admissionsHall",
+          "yaw": 180,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 25,
+          "pitch": 0,
+          "title": "Student Lockers",
+          "text": "Lockers for students to keep their things between classes."
+        },
+        {
+          "yaw": -45,
+          "pitch": 8,
+          "title": "Dean's List",
+          "text": "Recognising students with outstanding academic results."
+        }
+      ]
+    },
+    {
+      "id": "lockersEnd",
+      "name": "Corridor Windows",
+      "zone": "First Floor",
+      "intro": "Lockers on the right, tall windows on the left, and flags from around the world along the ceiling.",
+      "pano": {
+        "file": "GoingForward(12).glb",
+        "forward": -177
+      },
+      "links": [
+        {
+          "to": "class102Hall",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "lockers",
+          "yaw": 180,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -63,
+          "pitch": 4,
+          "title": "Corridor Windows",
+          "text": "Windows along the corridor let in plenty of daylight."
+        },
+        {
+          "yaw": -30,
+          "pitch": 22,
+          "title": "International Flags",
+          "text": "Flags from the many countries connected to the RIT community."
+        }
+      ]
+    },
+    {
+      "id": "class102Hall",
+      "name": "Classroom 102",
+      "zone": "First Floor",
+      "intro": "Classroom 102 is the door on your right. The corridor continues ahead.",
+      "startYaw": 0,
+      "pano": {
+        "file": "GoingForward_Class102(13).glb",
+        "forward": -158
+      },
+      "links": [
+        {
+          "to": "corridorMid",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "class102",
+          "yaw": 43,
+          "pitch": -8,
+          "label": "Classroom 102"
+        },
+        {
+          "to": "lockersEnd",
+          "yaw": 178,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": []
+    },
+    {
+      "id": "class102",
+      "name": "Inside Classroom 102",
+      "zone": "First Floor",
+      "intro": "A computer lab with rows of workstations and a large display at the front.",
+      "startYaw": 90,
+      "pano": {
+        "file": "Class102(14).glb",
+        "forward": 115
+      },
+      "links": [
+        {
+          "to": "class102Hall",
+          "yaw": -90,
+          "pitch": -16,
+          "label": "Corridor"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -65,
+          "pitch": 8,
+          "title": "Computer Lab",
+          "text": "Workstations for hands-on classes and lab sessions."
+        }
+      ]
+    },
+    {
+      "id": "corridorMid",
+      "name": "Main Corridor",
+      "zone": "First Floor",
+      "intro": "Halfway down the main corridor, with windows onto the courtyard on your left.",
+      "pano": {
+        "file": "GoingForward(15).glb",
+        "forward": 178
+      },
+      "links": [
+        {
+          "to": "class103Hall",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "class102Hall",
+          "yaw": 172,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -78,
+          "pitch": 4,
+          "title": "Courtyard Windows",
+          "text": "Windows along the left side of the corridor."
+        }
+      ]
+    },
+    {
+      "id": "class103Hall",
+      "name": "Classroom 103",
+      "zone": "First Floor",
+      "intro": "Classroom 103 is the door on your right.",
+      "startYaw": 0,
+      "pano": {
+        "file": "GoingForward_RIghtClass103(16).glb",
+        "forward": 155
+      },
+      "links": [
+        {
+          "to": "class104Hall",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "class103",
+          "yaw": 40,
+          "pitch": -8,
+          "label": "Classroom 103"
+        },
+        {
+          "to": "corridorMid",
+          "yaw": 180,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": []
+    },
+    {
+      "id": "class103",
+      "name": "Inside Classroom 103",
+      "zone": "First Floor",
+      "intro": "A computer lab with rows of workstations, a large display at the front and windows along the back.",
+      "startYaw": 90,
+      "pano": {
+        "file": "103Class.glb",
+        "forward": 103
+      },
+      "links": [
+        {
+          "to": "class103Hall",
+          "yaw": -90,
+          "pitch": -8,
+          "label": "Corridor"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -43,
+          "pitch": 8,
+          "title": "Computer Lab",
+          "text": "Workstations for hands-on classes and lab sessions."
+        }
+      ]
+    },
+    {
+      "id": "class104Hall",
+      "name": "Classroom 104 & Restrooms",
+      "zone": "First Floor",
+      "intro": "Classroom 104 is on your right; the student restrooms are on your left.",
+      "startYaw": 0,
+      "pano": {
+        "file": "GoingForward_LeftBathrooms_RightClass104(17).glb",
+        "forward": -95
+      },
+      "links": [
+        {
+          "to": "corridorEast",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "class104",
+          "yaw": 55,
+          "pitch": -8,
+          "label": "Classroom 104"
+        },
+        {
+          "to": "class103Hall",
+          "yaw": 180,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -50,
+          "pitch": 4,
+          "title": "Student Restrooms",
+          "text": "Restrooms for students on the first floor."
+        }
+      ]
+    },
+    {
+      "id": "class104",
+      "name": "Inside Classroom 104",
+      "zone": "First Floor",
+      "intro": "Another computer lab, with workstations around the room and a large display.",
+      "startYaw": 90,
+      "pano": {
+        "file": "Class104(18).glb",
+        "forward": -82
+      },
+      "links": [
+        {
+          "to": "class104Hall",
+          "yaw": -90,
+          "pitch": -16,
+          "label": "Corridor"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 55,
+          "pitch": 8,
+          "title": "Computer Lab",
+          "text": "Workstations for hands-on classes and lab sessions."
+        }
+      ]
+    },
+    {
+      "id": "corridorEast",
+      "name": "East Corridor",
+      "zone": "First Floor",
+      "intro": "The corridor continues east toward the library, past a drinking-water station.",
+      "pano": {
+        "file": "GoingForward(19).glb",
+        "forward": -62
+      },
+      "links": [
+        {
+          "to": "class105Hall",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "class104Hall",
+          "yaw": 180,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -148,
+          "pitch": 2,
+          "title": "Water Station",
+          "text": "Free filtered drinking water."
+        }
+      ]
+    },
+    {
+      "id": "class105Hall",
+      "name": "Classroom 105",
+      "zone": "First Floor",
+      "intro": "Classroom 105 is the door on your right. The library is at the end of the corridor.",
+      "startYaw": 0,
+      "pano": {
+        "file": "GoingForward_RightClass105(20).glb",
+        "forward": -177
+      },
+      "links": [
+        {
+          "to": "libraryHall",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "class105",
+          "yaw": 52,
+          "pitch": -8,
+          "label": "Classroom 105"
+        },
+        {
+          "to": "corridorEast",
+          "yaw": 178,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": []
+    },
+    {
+      "id": "class105",
+      "name": "Inside Classroom 105",
+      "zone": "First Floor",
+      "intro": "A computer lab with workstations along every wall and a large display at the front.",
+      "startYaw": 90,
+      "pano": {
+        "file": "Class105(21).glb",
+        "forward": -155
+      },
+      "links": [
+        {
+          "to": "class105Hall",
+          "yaw": -90,
+          "pitch": -16,
+          "label": "Corridor"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 100,
+          "pitch": 8,
+          "title": "Computer Lab",
+          "text": "Workstations for hands-on classes and lab sessions."
+        }
+      ]
+    },
+    {
+      "id": "libraryHall",
+      "name": "Library Corridor",
+      "zone": "First Floor",
+      "intro": "The last stretch of the corridor. The library entrance is just ahead.",
+      "pano": {
+        "file": "GoingForward(22).glb",
+        "forward": -170
+      },
+      "links": [
+        {
+          "to": "vestibule",
+          "yaw": 0,
+          "pitch": -16,
+          "label": "Continue"
+        },
+        {
+          "to": "class105Hall",
+          "yaw": -175,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 4,
+          "pitch": 14,
+          "title": "Library",
+          "text": "The library entrance, at the end of the corridor."
+        }
+      ]
+    },
+    {
+      "id": "vestibule",
+      "name": "Library Hall",
+      "zone": "First Floor",
+      "intro": "The library is straight ahead. The door on the left opens to the backyard; the stairs are on the right.",
+      "startYaw": 0,
+      "pano": {
+        "file": "LeftSideBackyard_ForwardLibrary_RightSideStairs(23).glb",
+        "forward": -120
+      },
+      "links": [
+        {
+          "to": "library",
+          "yaw": 20,
+          "pitch": -10,
+          "label": "Library"
+        },
+        {
+          "to": "backyard",
+          "yaw": -65,
+          "pitch": -10,
+          "label": "Backyard"
+        },
+        {
+          "to": "libraryHall",
+          "yaw": -165,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 95,
+          "pitch": 10,
+          "title": "Staircase",
+          "text": "A second staircase at the east end of the building."
+        }
+      ]
+    },
+    {
+      "id": "backyard",
+      "name": "Backyard",
+      "zone": "Outdoor",
+      "intro": "The backyard behind the building: an open green space with benches.",
+      "startYaw": -75,
+      "pano": {
+        "file": "Backyard(24).glb",
+        "forward": 45
+      },
+      "links": [
+        {
+          "to": "vestibule",
+          "yaw": 105,
+          "pitch": -10,
+          "label": "Back inside"
+        }
+      ],
+      "info": [
+        {
+          "yaw": -75,
+          "pitch": 6,
+          "title": "Backyard",
+          "text": "Open space behind the building, with benches under the trees."
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "zone": "First Floor",
+      "intro": "The RIT Kosovo library: study space, bookshelves, a reading lounge with beanbags, and the circulation desk.",
+      "startYaw": 0,
+      "pano": {
+        "file": "Library(25).glb",
+        "forward": 5
+      },
+      "links": [
+        {
+          "to": "vestibule",
+          "yaw": -160,
+          "pitch": -16,
+          "label": "Back"
+        }
+      ],
+      "info": [
+        {
+          "yaw": 0,
+          "pitch": 0,
+          "title": "Circulation Desk",
+          "text": "Borrow and return books, and ask the library staff for help."
+        },
+        {
+          "yaw": 95,
+          "pitch": -4,
+          "title": "Reading Lounge",
+          "text": "Sofas and beanbags for relaxed reading and group work."
+        },
+        {
+          "yaw": 65,
+          "pitch": 10,
+          "title": "Bookshelves",
+          "text": "The library's collection."
+        }
+      ]
+    }
+  ]
+}

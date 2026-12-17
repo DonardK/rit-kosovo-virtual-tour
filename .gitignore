@@ -1,0 +1,5 @@
+node_modules
+dist
+# 39 MB single-file build; rebuild with scripts/make_standalone.py
+RIT-Kosovo-Virtual-Tour.html
+__pycache__/
