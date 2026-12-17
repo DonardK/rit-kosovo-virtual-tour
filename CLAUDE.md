@@ -27,7 +27,12 @@ Edit `tour.json` directly. Changing a node's `pano.forward` rotates its panorama
 - `python scripts/build_panoramas.py [source_dir] [out_dir] [node_id ...]` (needs opencv-python, numpy; defaults to `../FIRSTFLOOR_3D` and `public/panos`)
 - `python scripts/make_standalone.py` after `npm run build` → `RIT-Kosovo-Virtual-Tour.html` (single ~39 MB file, panoramas embedded as data URLs via `window.__PANOS`, runs from file://). A copy lives in the parent folder.
 
+## Hosting
+- Live at https://donardk.github.io/rit-kosovo-virtual-tour/ (public repo DonardK/rit-kosovo-virtual-tour).
+- `.github/workflows/deploy.yml` builds with Vite and deploys to GitHub Pages on every push to `main`; `base: './'` keeps asset paths working under the /rit-kosovo-virtual-tour/ subpath.
+- The repo holds code + generated `public/panos/` only; the .glb sources, old photos and the standalone HTML stay local (gitignored / outside the repo).
+
 ## Status / ideas
 - Switched to real 360° captures (Dec 2026). Tested in the in-app browser: full route, side rooms in and out, backyard, map jumps, standalone bundle served over HTTP. VR untested on real hardware.
 - The east staircase and lobby stairs are view-only. FloorMap skips any stop missing from `POS` (add one there for every new node).
-- Possible next: second floor, official logo, deploy dist/ to static hosting, smaller standalone (lower JPEG quality or 3072 panoramas).
+- Possible next: second floor, official logo, smaller standalone (lower JPEG quality or 3072 panoramas).
